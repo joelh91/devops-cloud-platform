@@ -10,3 +10,4 @@ __pycache__/
 
 .pytest_cache/
 kubernetes/database/secret.yaml
+terraform/.terraform/
