@@ -31,6 +31,33 @@ User / Browser
 +-------------+
 ```
 
+## Cloud Deployment
+
+For the cloud setup, I used Terraform to define the AWS infrastructure.
+
+```text
+GitHub
+   |
+   v
+GitHub Actions
+   |
+   v
+Amazon ECR
+   |
+   v
+Amazon EKS
+   |
+   +---- Frontend
+   |
+   +---- Backend
+           |
+           v
+      Amazon RDS
+      PostgreSQL
+
+
+
+
 ## Technologies
 
 - Docker
